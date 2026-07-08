@@ -135,4 +135,4 @@ heart-disease-prediction/
 
 ## 👨‍💻 Author
 
-Nersiya
+Nersiya Vensi

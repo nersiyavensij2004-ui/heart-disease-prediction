@@ -6,7 +6,7 @@ This project predicts whether a patient has heart disease using machine learning
 
 ---
 
-## 📂 Dataset
+## Dataset
 
 - **Dataset:** UCI Heart Disease Dataset
 - **Samples:** 1,025

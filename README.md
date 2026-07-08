@@ -1,6 +1,6 @@
-# ❤️ Heart Disease Prediction using Machine Learning
+# Heart Disease Prediction using Machine Learning
 
-## 📌 Project Overview
+## Project Overview
 
 This project predicts whether a patient has heart disease using machine learning classification algorithms. The workflow includes data preprocessing, exploratory data analysis (EDA), model training, evaluation, and model saving for deployment.
 
@@ -22,7 +22,7 @@ After removing duplicate patient records:
 
 ---
 
-## 🛠️ Project Pipeline
+## Project Pipeline
 
 1. Load Dataset
 2. Data Inspection
@@ -36,7 +36,7 @@ After removing duplicate patient records:
 
 ---
 
-## 🤖 Machine Learning Models
+## Machine Learning Models
 
 - Logistic Regression
 - Random Forest
@@ -45,7 +45,7 @@ After removing duplicate patient records:
 
 ---
 
-## 📊 Model Performance
+## Model Performance
 
 | Model | Accuracy | Precision | Recall | F1-score | AUC |
 |--------|---------:|----------:|--------:|---------:|----:|
@@ -56,7 +56,7 @@ After removing duplicate patient records:
 
 ---
 
-## 🏆 Best Performing Model
+## Best Performing Model
 
 **Logistic Regression**
 
@@ -68,7 +68,7 @@ After removing duplicate patient records:
 
 ---
 
-## 📈 Visualizations
+## Visualizations
 
 The project includes:
 
@@ -79,7 +79,7 @@ The project includes:
 
 ---
 
-## 📦 Python Libraries
+## Python Libraries
 
 - pandas
 - numpy
